@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine’s Day ❤️</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff4b6e, #ff758c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+  }
+
+  .card {
+    background: #fff;
+    width: 360px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+
+  h1 {
+    color: #e60023;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  img {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 15px;
+    display: none;
+  }
+
+  button {
+    margin-top: 15px;
+    background: #e60023;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+
+  .surprise-text {
+    display: none;
+    font-size: 18px;
+    margin-top: 15px;
+    color: #ff1e56;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Happy Valentine’s Day ❤️</h1>
+  <p>You make my world more beautiful 🌍💖</p>
+
+  <button onclick="showSurprise()">Click for Surprise 🎁</button>
+
+  <!-- SURPRISE MESSAGE -->
+  <div class="surprise-text" id="text">
+    You are my favorite person 💕  
+    Forever grateful for you 💖
+  </div>
+
+  <!-- SURPRISE IMAGE -->
+  <img id="image" src="photo.jpg" alt="My Love">
+</div>
+
+<script>
+  function showSurprise() {
+    document.getElementById("text").style.display = "block";
+    document.getElementById("image").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
+
+
+
+
+
